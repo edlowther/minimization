@@ -2,7 +2,7 @@
 
 Open-source software to randomly allocate participants in clinical trials to the control or experimental arms of a study, while minimizing differences in the distribution of key patient characteristics between the two study groups. 
 
-- [ ] option 1
+- [x] option 1
 - [ ] option 2
 
 ### Motivation
